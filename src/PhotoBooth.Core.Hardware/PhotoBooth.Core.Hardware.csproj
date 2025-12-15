@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PhotoBooth.Common\PhotoBooth.Common.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Camera SDK libraries -->
+    <PackageReference Include="AForge.Video.DirectShow" Version="2.2.5" />
+    <PackageReference Include="System.Management" Version="8.0.0" />
+    
+    <!-- TODO: Add Canon EDSDK and Nikon SDK DLL references manually -->
+    <!-- These are proprietary SDKs that require licensing -->
+  </ItemGroup>
+
+</Project>

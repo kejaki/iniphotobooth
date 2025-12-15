@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PhotoBooth.Common\PhotoBooth.Common.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- State machine library -->
+    <PackageReference Include="Stateless" Version="5.16.0" />
+  </ItemGroup>
+
+</Project>
